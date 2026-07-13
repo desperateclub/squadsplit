@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SquadSplit - Setup Squad</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans min-h-screen flex items-center justify-center p-4">
+    <div class="max-w-md w-full space-y-6">
+        <div class="text-center">
+            <h1 class="text-2xl font-black text-slate-200">Hey, {{ name }}! 👋</h1>
+            <p class="text-xs text-slate-400 mt-1">You aren't part of an active expense squad yet.</p>
+        </div>
+
+        <div class="bg-slate-800/60 backdrop-blur-md p-5 rounded-2xl border border-slate-700/50 shadow-xl space-y-3">
+            <h2 class="text-sm font-bold text-emerald-400 uppercase tracking-wider">Start a New Squad</h2>
+            <form action="/create-squad" method="POST" class="space-y-3">
+                <input type="text" name="squad_name" required placeholder="e.g., Weekend Lunch Crew" class="w-full bg-slate-900 border border-slate-700 rounded-xl p-2.5 text-sm text-slate-200 focus:outline-none focus:border-cyan-500">
+                <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 rounded-xl text-sm transition">
+                    Create & Get Invite Code
+                </button>
+            </form>
+        </div>
+
+        <div class="text-center text-xs text-slate-500 font-bold uppercase tracking-widest">OR</div>
+
+        <div class="bg-slate-800/60 backdrop-blur-md p-5 rounded-2xl border border-slate-700/50 shadow-xl space-y-3">
+            <h2 class="text-sm font-bold text-cyan-400 uppercase tracking-wider">Join a Friend's Squad</h2>
+            <form action="/join-squad" method="POST" class="space-y-3">
+                <input type="text" name="invite_code" required placeholder="Enter 6-Digit Code" class="w-full bg-slate-900 border border-slate-700 rounded-xl p-2.5 text-sm text-slate-200 focus:outline-none focus:border-cyan-500 tracking-widest uppercase text-center">
+                <button type="submit" class="w-full bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-2.5 rounded-xl text-sm transition">
+                    Join Squad
+                </button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

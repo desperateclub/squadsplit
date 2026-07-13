@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SquadSplit - Login</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans min-h-screen flex items-center justify-center p-4">
+    <div class="max-w-md w-full bg-slate-800/60 backdrop-blur-md p-6 rounded-2xl border border-slate-700/50 shadow-xl space-y-4">
+        <div class="text-center">
+            <h1 class="text-2xl font-black bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent">WELCOME BACK</h1>
+            <p class="text-xs text-slate-400 mt-1">Log in to check your weekend ledger</p>
+        </div>
+        <form action="/login" method="POST" class="space-y-4">
+            <div>
+                <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Email Address</label>
+                <input type="email" name="email" required placeholder="you@example.com" class="w-full bg-slate-900 border border-slate-700 rounded-xl p-2.5 text-sm text-slate-200 focus:outline-none focus:border-cyan-500">
+            </div>
+            <div>
+                <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Password</label>
+                <input type="password" name="password" required placeholder="••••••••" class="w-full bg-slate-900 border border-slate-700 rounded-xl p-2.5 text-sm text-slate-200 focus:outline-none focus:border-cyan-500">
+            </div>
+            <button type="submit" class="w-full bg-gradient-to-r from-emerald-500 to-cyan-500 text-slate-950 font-extrabold py-3 rounded-xl text-sm tracking-wide shadow-lg active:scale-[0.99] transition duration-150">
+                LOG IN
+            </button>
+        </form>
+        <p class="text-xs text-center text-slate-400">New squad member? <a href="/signup" class="text-cyan-400 hover:underline font-bold">Create an account</a></p>
+    </div>
+</body>
+</html>
